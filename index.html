@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos de Teleprocesos y Capas OSI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Información personal -->
+    <div class="info-personal">
+        <p><strong>Nombre:</strong>María Teresa Vásquez Cordero</p>
+        <p><strong>CI:</strong> 30741772</p>
+    </div>
+    
+    <!-- Nombre de la materia -->
+    <div class="materia">
+        <h2>Teleprocesos</h2>
+    </div>
+    
+    <!-- Título principal -->
+    <h1 class="titulo-principal">Fundamentos de los Teleprocesos y Capas OSI</h1>
+    
+    <!-- Índice dinámico -->
+    <div class="indice">
+        <h2>Índice</h2>
+        <ul>
+            <li><a href="#teleprocesos">1. Fundamentos de los Teleprocesos</a>
+                <ul>
+                    <li><a href="#definicion-teleprocesos">1.1. Definición y Conceptos Básicos</a></li>
+                    <li><a href="#elementos-teleprocesos">1.2. Elementos de un Sistema de Teleproceso</a></li>
+                    <li><a href="#aplicaciones-teleprocesos">1.3. Aplicaciones de los Teleprocesos</a></li>
+                </ul>
+            </li>
+            <li><a href="#modelo-osi">2. Modelo OSI</a>
+                <ul>
+                    <li><a href="#introduccion-osi">2.1. Introducción al Modelo OSI</a></li>
+                    <li><a href="#capas-osi">2.2. Las 7 Capas del Modelo OSI</a></li>
+                    <li><a href="#importancia-osi">2.3. Importancia del Modelo OSI</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+    
+    <!-- Contenido del informe -->
+    <div class="contenido">
+        <section id="teleprocesos">
+            <h2>1. Fundamentos de los Teleprocesos</h2>
+            
+            <div id="definicion-teleprocesos">
+                <h3>1.1. Definición</h3>
+                <p>Los teleprocesos, también conocidos como procesamiento remoto, se refieren al conjunto de técnicas y tecnologías que permiten el procesamiento de información a distancia. Este concepto surge de la necesidad de conectar terminales remotas con sistemas centrales de procesamiento, facilitando el acceso a recursos informáticos desde ubicaciones geográficamente dispersas. El término, surge a finales de la década de 1960, es una combinación de las palabras "telecomunicación" y "proceso de datos". Refleja la unión de la informática con las telecomunicaciones para permitir que la capacidad de procesamiento de las computadoras pudiera ser accesible de forma remota.</p>
+                         
+            <div id="elementos-teleprocesos">
+                <h3>1.2. ¿Cómo funciona un teleproceso?</h3>
+                <p>Para que un teleproceso pueda llevarse a cabo, se necesita la interacción de varios componentes fundamentales que aseguran la transmisión y el procesamiento correcto de la información.</p>
+                <ul>
+                    <li><strong>Fuente:</strong> Es el origen de la información. Puede ser una persona introduciendo datos, un sensor capturando una medida o cualquier dispositivo que genere los datos a procesar.</li>
+                    <li><strong>Transmisor:</strong> Convierte los datos generados por la fuente en una señal que pueda ser enviada a través de la red. Un ejemplo clásico es un módem, que modula las señales digitales de una computadora para que puedan viajar por una línea telefónica.</li>
+                    <li><strong>Canal de Transmisión:</strong>Es el medio físico o inalámbrico por el cual viaja la señal. Puede ser un cable de cobre, fibra óptica, microondas o enlaces satelitales.</li>
+                    <li><strong>Receptor:</strong> Recibe la señal del canal de transmisión y la convierte de nuevo en datos comprensibles para el destino. Siguiendo el ejemplo anterior, un módem en el otro extremo demodularía la señal.</li>
+                    <li><strong>Destino:</strong>Es el punto final que recibe y procesa los datos. Típicamente, es una unidad central de procesamiento o un servidor que ejecuta las instrucciones enviadas. </li>
+                </ul>
+            </div>
+            
+            <div id="aplicaciones-teleprocesos">
+                <h3>1.3. Aplicaciones de los Teleprocesos</h3>
+                <p>Los sistemas de teleproceso tienen aplicaciones en diversos campos:</p>
+                <ul>
+                    <li><strong>Sistemas bancarios:</strong> Cuando  se realiza una transacción, en el cajero automático este envía los datos de la solicitud a través de una red al servidor central del banco para su procesamiento y autorización.</li>
+                    <li><strong>Reservaciones:</strong> Aerolíneas, hoteles, alquiler de vehículos. Al realizar alguna de estás acciones se interactua con un sistema de teleproceso que consulta y actualiza una base de datos central en tiempo real.</li>
+                    <li><strong>Telemedicina:</strong> El monitoreo remoto de pacientes implica el envío constante de datos a una central para su análisis y procesamiento.</li>
+                  <li><strong>Correo electrónico y mensajería instantánea:</strong>Al enviar un mensaje, viaja a través de una red hasta un servidor, que lo procesa y lo reenvía al destinatario.</li>
+                
+                
+          
+                
+                </ul>
+            </div>
+        </section>
+        
+        <section id="modelo-osi">
+            <h2>2. Modelo OSI</h2>
+            
+            <div id="introduccion-osi">
+                <h3>2.1. Introducción al Modelo OSI</h3>
+                <p>El modelo OSI (Open Systems Interconnection o Interconexión de Sistemas Abiertos) es un marco conceptual que estandariza las funciones de un sistema de telecomunicaciones o de computación, dividiéndolas en siete capas abstractas.</p>
+                <p>Su principal objetivo es facilitar la interoperabilidad entre diversos sistemas y simplificar el proceso de diseño, enseñanza y solución de problemas en las redes de comunicación. El modelo OSI sigue siendo una herramienta educativa fundamental para entender cómo funcionan las redes.</p>
+              </div>
+            
+            <div id="capas-osi">
+                <h3>2.2. Las 7 Capas del Modelo OSI</h3>
+                
+                <div class="capa-osi">
+                    <h4>Capa 7: Aplicación</h4>
+                    <p>Proporcionar interfaces y servicios de red para aplicaciones de usuario final (HTTP, FTP, SMTP), traduciendo sus requerimientos a protocolos estandarizados. No incluye el software en sí, sino los servicios que este consume.</p>
+                </div>
+                
+                <div class="capa-osi">
+                    <h4>Capa 6: Presentación</h4>
+                    <p>Se encarga de la representación de los datos, incluyendo codificación, compresión y cifrado. Garantiza que los datos enviados por la capa de aplicación de un sistema puedan ser leídos por la capa de aplicación de otro.</p>
+                </div>
+                
+                <div class="capa-osi">
+                    <h4>Capa 5: Sesión</h4>
+                    <p>Establece, gestiona y finaliza las conexiones entre aplicaciones. Controla el diálogo entre computadoras, determinando cuándo comenzar, pausar o terminar una comunicación.</p>
+                </div>
+                
+                <div class="capa-osi">
+                    <h4>Capa 4: Transporte</h4>
+                    <p>Proporciona transferencia confiable de datos entre sistemas finales. Se encarga del control de flujo, segmentación y reensamblado de datos. Protocolos: TCP, UDP.</p>
+                </div>
+                
+                <div class="capa-osi">
+                    <h4>Capa 3: Red</h4>
+                    <p>Gestiona el direccionamiento lógico y el enrutamiento de paquetes a través de la red. Determina la mejor ruta para enviar datos desde el origen al destino. Dispositivos: routers.</p>
+                </div>
+                
+                <div class="capa-osi">
+                    <h4>Capa 2: Enlace de Datos</h4>
+                    <p>Proporciona transferencia confiable de datos a través del medio físico. Se encarga de la detección y corrección de errores, control de acceso al medio y direccionamiento físico (MAC). Dispositivos: switches, bridges.</p>
+                </div>
+                
+                <div class="capa-osi">
+                    <h4>Capa 1: Física</h4>
+                    <p>Define las especificaciones eléctricas, mecánicas y funcionales para activar, mantener y desactivar el enlace físico entre sistemas. Incluye cables, conectores, señales eléctricas/ópticas.</p>
+                </div>
+            </div>
+            
+            <div id="importancia-osi">
+                <h3>2.3. Importancia del Modelo OSI</h3>
+                <p>El modelo OSI (Open Systems Interconnection) es fundamental en el mundo de las redes, y su importancia, aunque a menudo subestimada frente al predominio del modelo TCP/IP, es profunda y multifacética. Su verdadero valor no reside en su implementación directa en la internet moderna, sino en su rol como el pilar conceptual, educativo y diagnóstico que ha guiado el desarrollo de las redes durante décadas.</p>
+                <p>La principal contribución del modelo OSI es la estandarización y la modularidad. Antes de su concepción, las redes eran sistemas propietarios y caóticos. Si una empresa creaba una red, sus dispositivos solo podían comunicarse entre sí, creando "islas" tecnológicas incompatibles. El modelo OSI propuso una solución radical: dividir el complejo proceso de comunicación en siete capas abstractas y bien definidas. Esta estructura por capas funciona como un plano maestro que permite a los fabricantes y desarrolladores de software crear productos que puedan operar en conjunto. Al definir claramente las responsabilidades de cada nivel (desde la transmisión de bits en la capa física hasta la interacción con el usuario en la capa de aplicación), se aseguró que un producto diseñado para la Capa 3 (Red), como un router, pudiera funcionar con cualquier tecnología de la Capa 2 (Enlace de Datos), ya sea Ethernet o Wi-Fi. Esta modularidad fomenta la competencia y la innovación, ya que una mejora en una capa no requiere una reinvención total del sistema.</p>
+                <p>Como herramienta educativa, el modelo OSI es el principal marco pedagógico utilizado en todo el mundo para enseñar los fundamentos de las redes de computadoras. Su enfoque lógico y estratificado permite a los estudiantes desglosar un proceso abstracto y complejo en partes más pequeñas y digeribles. Aprender cómo los datos son segmentados, encapsulados, enrutados y finalmente presentados al usuario a través de estas capas proporciona una comprensión sólida y duradera de las comunicaciones de red.</p>
+                <p>Finalmente, su importancia es inmensa en el diagnóstico y la resolución de problemas (troubleshooting). Cuando una conexión de red falla, los ingenieros y técnicos utilizan el modelo OSI como una guía sistemática para identificar la fuente del error. En lugar de adivinar al azar, aplican un enfoque metódico: ¿Está el cable bien conectado (Capa 1)? ¿La tarjeta de red tiene una dirección MAC válida y el switch la reconoce (Capa 2)?Este proceso de verificación, capa por capa, es una de las habilidades más fundamentales en la administración de redes, permitiendo aislar problemas de manera eficiente y lógica. En esencia, aunque no "usemos" OSI directamente al navegar por la web, su filosofía y estructura son la base invisible que ha permitido construir, entender y mantener el complejo ecosistema de redes interconectadas que define nuestro mundo actual.</p>
+            </div>
+        </section>
+       
+    </div>
+</body>
+</html>
